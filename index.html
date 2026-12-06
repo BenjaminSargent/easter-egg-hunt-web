@@ -92,7 +92,7 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"><script>(function(){var ctxs=[];var AC=window.AudioContext||window.webkitAudioContext;if(AC){var P=function(a,b){var c=new AC(a,b);ctxs.push(c);return c;};P.prototype=AC.prototype;window.AudioContext=P;window.webkitAudioContext=P;}var el=null;function unlock(){try{if(!el){el=document.createElement('audio');el.setAttribute('playsinline','');el.loop=true;el.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';el.play().catch(function(){});}ctxs.forEach(function(c){if(c.state!=='running'){c.resume();}var b=c.createBuffer(1,1,22050),s=c.createBufferSource();s.buffer=b;s.connect(c.destination);s.start(0);});}catch(e){}}['touchend','click','pointerup','keydown'].forEach(function(e){window.addEventListener(e,unlock,true);});})();</script>
 	</head>
 	<body>
 		<canvas id="canvas">
