@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798326864|3495235';
+const CACHE_VERSION = '1798408953|2934269';
 /** @type {string} */
 const CACHE_PREFIX = 'Sargent Easter E-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
